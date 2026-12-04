@@ -1,0 +1,26 @@
+# Daily AI Research Digest
+*Generated on: December 04, 2026 at 14:18*
+
+### OpenAI
+
+* **Frontier Model Architecture & Lineup**: Announced the rollout of the GPT-6 family, featuring **GPT-6.2 Astra and Sol** [Link](https://openai.com/index/introducing-gpt-6-2-astra-sol), **GPT-6.1 Sol** [Link](https://openai.com/index/introducing-gpt-6-1-sol), and **GPT-6.1 Terra** [Link](https://openai.com/index/introducing-gpt-6-1-terra) for fast multimodal computer use. Additionally released **GPT-6 Cyber** specialized for authorized vulnerability hunting and defense [Link](https://openai.com/index/introducing-gpt-6-cyber).
+* **Agentic Workflows & Tooling ("Dots")**: Launched **dots**—proactive background assistants capable of cross-application coordination, local agentic execution, and maintaining state over multi-day workflows [Link](https://openai.com/index/introducing-dots). Released the **Decisions API** for low-latency, high-frequency, low-cost programmatic routing and binary choice evaluations [Link](https://openai.com/index/decisions-api).
+* **Developer Sandboxing & Infrastructure**: Open-sourced **Shirudo**, a runtime defense for Linux maintaining execution safety during dynamic hotpatching [Link](https://openai.com/index/introducing-shirudo). Detailed internal Git-compatible backend infrastructure (**Pando**) built to scale the massive branch-and-merge frequency driven by autonomous Codex workflows [Link](https://openai.com/index/scaling-git-at-openai).
+* **Security & Autonomous Patching**: Released case studies highlighting fully automated pipelines that discovered, validated, and generated fixes for 948 local privilege-escalation vulnerabilities in the Linux kernel [Link](https://openai.com/index/a-thousand-fewer-paths-to-root). Expanded enterprise safety stacks with **Daybreak Red/Blue** automated threat ingestion integrations [Link](https://openai.com/index/daybreak-red-aws-govcloud).
+* **Vertical Science & Bio Integration**: Demonstrated intrinsic protein structure design capabilities using reasoning loops coupled with code interpreters [Link](https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities]. Released `BioBasicsBench` to evaluate agents on raw experimental wet-lab biological data manipulation [Link](https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science].
+
+---
+
+### Google AI
+
+* **API Architectural Updates**: Introduced mid-conversation instructions and tool-switching capabilities directly into the Gemini API runtime [Link](https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/). Released **Tool Retrieval** configurations to scale context efficiency when handling vast tool ecosystems [Link](https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/).
+* **Inference & Multimodal Efficiency**: Announced **Gemini Omni 1.2 Flash**, optimized for lower-latency and cost-effective processing of extended video contexts [Link](https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/). Launched the **Gemini Decisions API** targeting high-speed multimodal calibration and structured classification loops [Link](https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/).
+* **Core Search Integration**: Integrated **Gemini 4 Hydrogen** deep reasoning architectures directly into core Google Search surfaces [Link](https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/) alongside granular model training opt-out controls for Search, Maps, and Shopping history [Link](https://blog.google/products-and-platforms/products/search/search-services-history-controls/).
+
+---
+
+### Hugging Face
+
+* **On-Device & Sub-Billion Open Models**: Released **Qwen 4** frontier on-device model family [Link](https://huggingface.co/blog/qwen4], alongside ultra-compact vision-language systems like **Molmo 3** [Link](https://huggingface.co/blog/allenai/molmo3] and **VisionPsy2** for sub-1B hardware constraints [Link](https://huggingface.co/blog/qvac/visionpsy2-blog]. 
+* **Inference Optimization & Hardware Scaling**: Highlighted MoE expert-streaming techniques handling 180B parameter mixtures within constrained 32GB RAM local boundaries [Link](https://huggingface.co/blog/moe-expert-streaming]. Published performance benchmarks targeting `llama.cpp` on AMD Ryzen/Radeon platforms [Link](https://huggingface.co/blog/ggml-org/llamacpp-amd-bench] and AWS Trainium architecture integrations (`TorchNeuron`) [Link](https://huggingface.co/blog/hf-torchneuron].
+* **Agentic Post-Training & Reinforcement Learning**: Explored database-grounded reinforcement learning environments via Microsoft's `ThinkingBox`, mapping SQL execution outputs directly to agent policy rewards [Link](https://huggingface.co/blog/microsoft/thinkingbox-training]. Released `Holo4` frameworks aimed at powering generalist computer-use infrastructure layers [Link](https://huggingface.co/blog/Hcompany/holo4].
