@@ -1,0 +1,30 @@
+# Daily AI Research Digest
+*Generated on: December 16, 2026 at 16:40*
+
+### OpenAI
+
+* **GPT-6.3 Astra & GPT-6.2 Models:** OpenAI introduced the flagship **GPT-6.3 Astra** model alongside **GPT-6.2 Astra and Sol**, bringing advanced professional reasoning, coding capabilities, lower-cost efficiency, and native computer-use execution across ChatGPT Work, Codex, and API integrations. ([OpenAI](https://openai.com/index/introducing-gpt-6-3-astra), [OpenAI](https://openai.com/index/introducing-gpt-6-2-astra-sol))
+* **GPT-6 Cyber & Automated Vulnerability Discovery:** OpenAI detailed **GPT-6 Cyber**, a specialized cybersecurity model trained to find exploitable vulnerabilities and safely generate patches. Paired with "Dynamic Weird Machine Programming," OpenAI showcased an autonomous pipeline that detected and patched 948 local privilege-escalation vulnerabilities in the Linux kernel. ([OpenAI](https://openai.com/index/dynamic-weird-machine-programming), [OpenAI](https://openai.com/index/introducing-gpt-6-cyber), [OpenAI](https://openai.com/index/a-thousand-fewer-paths-to-root))
+* **Proactive "Dots" Ecosystem:** OpenAI launched **dots**, proactive background AI assistants that execute complex, multi-app workflows unprompted across platforms like macOS, ChatGPT, and development environments. ([OpenAI](https://openai.com/index/bringing-dots-to-more-people-in-chatgpt), [OpenAI](https://openai.com/index/introducing-dots))
+* **Codex Scaling & Internal Infrastructure ("Pando"):** To support massive Codex-driven development cycles, OpenAI engineered **Pando**, a custom Git-compatible backend designed for hyperscale code generation and automated repository manipulation. ([OpenAI](https://openai.com/index/scaling-git-at-openai))
+* **Cryptographic & Post-Quantum Joint Action:** OpenAI and Anthropic issued a joint advisory warning of emerging classical cryptographic weaknesses, accelerating industry commitments to NIST's post-quantum standards alongside major cloud providers. ([OpenAI](https://openai.com/index/joint-statement-recent-advances-cryptography), [OpenAI](https://openai.com/index/joint-statement-post-quantum-cryptography))
+* **Biosecurity & Protein Design Benchmarks:** GPT-6 models demonstrated intrinsic protein-design capabilities, correctly structuring and binding across targets. OpenAI also introduced **BioBasicsBench** and **MedChemBench** to rigorously evaluate agent performance on wet-lab data and molecular reasoning. ([OpenAI](https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities), [OpenAI](https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science), [OpenAI](https://openai.com/index/introducing-medchembench))
+
+---
+
+### Google AI
+
+* **Gemini Titanium & Gemini 4 Science Integrations:** Google announced **Gemini Titanium** for advanced enterprise cyber defense infrastructure, alongside deep architectural deployments of **Gemini 4** to accelerate hypothesis generation and multi-variable data processing in scientific research. ([Google AI](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/), [Google AI](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/))
+* **Google AI Ultra for Coding Agents:** Google opened native support to run **Gemini 4** directly within leading third-party and ecosystem coding agents (including Amp Code, Hermes Agent, and OpenCode) via the Google AI Ultra plan. ([Google AI](https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/))
+* **SynthID Detector and Verify AI API:** Google expanded its watermarking architecture by updating the **SynthID Detector** to cross-examine C2PA Content Credentials and releasing the programmatic **Verify AI API**. ([Google AI](https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/))
+* **Mid-Conversation Instruction Updates in API:** The Gemini API introduced native support for mid-conversation instruction injections and dynamic runtime tool adjustments without dropping session context. ([Google AI](https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/))
+
+---
+
+### Hugging Face
+
+* **Tokenizers v1.0.0 Release:** Hugging Face launched `tokenizers v1.0.0`, achieving major performance optimizations for serialization correctness, multi-language parity, and lower-latency token streaming across inference runtimes. ([Hugging Face](https://huggingface.co/blog/tokenizers-v1-release))
+* **Petabyte-Scale Streaming (`hf-s3ream`):** Introduced petabyte-scale native streaming capability directly from Amazon S3 object stores into Hugging Face Hub Buckets to bypass local storage bottlenecks during pre-training ingestion. ([Hugging Face](https://huggingface.co/blog/hf-s3ream))
+* **Post-Quantum SSH Infrastructure:** The ecosystem rolled out standardized configuration documentation and tooling for deploying native Post-Quantum SSH authentication keys across Hub repositories and deployment instances. ([Hugging Face](https://huggingface.co/blog/ssh-post-quantum))
+* **Advanced Multi-Agent & Swarm Frameworks:** Released technical breakdowns and benchmarks for multi-agent execution patterns (`training-swarms`), mapping optimal messageboard architectures, asynchronous swarms, and artifactory memory management for autonomous clusters. ([Hugging Face](https://huggingface.co/blog/training-swarms-part-2), [Hugging Face](https://huggingface.co/blog/training-swarms))
+* **Liquid AI (LFM3) & Meta (Muse Spark Open):** Highlighted the arrival of open-weight architectures including Liquid AI’s specialized multimodal **LFM3** and Meta’s frontier multimodal mixture-of-experts model **Muse Spark Open**. ([Hugging Face](https://huggingface.co/blog/LiquidAI/lfm3), [Hugging Face](https://huggingface.co/blog/meta-muse-spark-open))
